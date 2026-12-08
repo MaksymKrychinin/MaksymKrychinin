@@ -60,7 +60,6 @@ A Java Spring project simulating a cruise booking system. Users can search for a
 - LinkedIn: [maksym-krychinin](https://www.linkedin.com/in/maksym-krychinin/)
 - Email: maksymkrychinin@gmail.com
 - Telegram: [@max_mm3x](https://t.me/max_mm3x)
-- Phone: +380 (99) 549 5401
 
 ---
 
